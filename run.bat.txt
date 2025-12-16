@@ -1,0 +1,14 @@
+@echo off
+echo Compiling...
+javac -cp ".;json.jar" CohereChatBot.java
+
+if %errorlevel% neq 0 (
+    echo ❌ Compilation failed!
+    pause
+    exit /b
+)
+
+echo Running Chatbot...
+java -cp ".;json.jar" CohereChatBot
+
+pause
